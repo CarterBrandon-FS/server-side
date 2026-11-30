@@ -59,4 +59,6 @@ export interface WeatherData {
   forecast: {
     list: Forecastitems[];
   };
+
+  tempSymbol: string;
 }
